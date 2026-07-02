@@ -1,24 +1,7 @@
-# README
+Testing integration of pexels api.
 
-This README would normally document whatever steps are necessary to get the
-application up and running.
+Exercise from the odin project:
+https://www.theodinproject.com/lessons/ruby-on-rails-pexels-api
 
-Things you may want to cover:
-
-* Ruby version
-
-* System dependencies
-
-* Configuration
-
-* Database creation
-
-* Database initialization
-
-* How to run the test suite
-
-* Services (job queues, cache servers, search engines, etc.)
-
-* Deployment instructions
-
-* ...
+API source:
+https://www.pexels.com/
