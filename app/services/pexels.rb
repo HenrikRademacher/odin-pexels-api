@@ -6,7 +6,7 @@ class Pexels
   def collection(index, page)
     options = {
       query: {
-        per_page: 2,
+        per_page: 20,
         page: page
       },
       headers: {
