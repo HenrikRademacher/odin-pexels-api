@@ -1,0 +1,11 @@
+<h1>View a collection from pexels</h1>
+<p>The first 2 pictures from a given collection will be shown.</p>
+<p><%= link_to "Reset Filter", root_path %></p>
+
+<%= form_with url: "static_pages/index", method: :get do | form | %>
+    <%= form.label :collection, "Seach for collection:" %>
+    <%= form.text_field :collection, value: "hqiwwj" %>
+    <%= form.label :page, "Select page" %>
+    <%= form.number_field :page, value: 1 %>
+    <%= form.submit "Load" %>
+<% end %>
